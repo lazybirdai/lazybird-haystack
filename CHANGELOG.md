@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-11-27)
+
+- The free plan now gives 3,000 credits to start: the README says so, and the out-of-credits error no longer mentions a monthly reset.
+
 ## 0.1.0 (2026-11-03)
 
 First release.

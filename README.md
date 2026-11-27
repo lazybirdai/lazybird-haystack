@@ -14,7 +14,7 @@ Requires Python 3.10 or later and Haystack 2.12 or later.
 
 ## Set up your account
 
-1. [Sign up for Lazybird](https://www.lazybird.app). The free plan includes 10,000 credits a month, no credit card needed.
+1. [Sign up for Lazybird](https://www.lazybird.app). The free plan includes 3,000 credits to start, no credit card needed.
 2. Open [Studio settings](https://www.lazybird.app/studio/settings) and create an API key.
 3. Set it as an environment variable:
 
@@ -109,7 +109,7 @@ An invalid API key, missing credits or another failed request raises `LazybirdEr
 
 ## Pricing
 
-One credit is one character of text, shared between the Lazybird studio and the API. The free plan includes 10,000 credits a month; paid plans start at $9 a month and include commercial usage rights. See [pricing](https://www.lazybird.app/pricing).
+One credit is one character of text, shared between the Lazybird studio and the API. The free plan includes 3,000 credits to start; paid plans start at $9 a month and include commercial usage rights. See [pricing](https://www.lazybird.app/pricing).
 
 ## Resources
 

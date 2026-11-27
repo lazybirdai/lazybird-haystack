@@ -162,8 +162,7 @@ def _raise_for_error(response: httpx.Response) -> None:
     if status == 422:
         if re.search("credit", message, re.IGNORECASE):
             raise LazybirdError(
-                "You are out of Lazybird credits. Get more at lazybird.app/pricing, "
-                "or wait for your monthly credits to reset."
+                "You are out of Lazybird credits. Get more at lazybird.app/pricing."
             )
         raise LazybirdError(f"{message or 'Your plan does not allow this request.'} See lazybird.app/pricing.")
     if status == 429:
