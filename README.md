@@ -2,7 +2,7 @@
 
 [Lazybird](https://www.lazybird.app) text to speech for [Haystack](https://haystack.deepset.ai). The `LazybirdTextToSpeech` component turns text into natural AI speech (MP3) in your pipelines and agents, for voiceovers, spoken answers, announcements and anything else that should talk.
 
-Lazybird is an AI voiceover generator with 500+ voices in 150+ languages and accents, voice cloning, voice design and a [text to speech API](https://www.lazybird.app/text-to-speech-api).
+Lazybird is an AI voiceover generator with realistic voices in 80 languages, voice cloning, voice design and a [text to speech API](https://www.lazybird.app/text-to-speech-api).
 
 ## Install
 

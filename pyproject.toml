@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "lazybird-haystack"
-version = "0.1.1"
-description = "Lazybird text to speech for Haystack: natural AI voices (MP3) in your pipelines and agents, 500+ voices in 150+ languages."
+version = "0.1.2"
+description = "Lazybird text to speech for Haystack: natural AI voices (MP3) in your pipelines and agents, in 80 languages, with voice cloning and voice design."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
